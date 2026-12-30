@@ -80,4 +80,4 @@ http.createServer(async (req, res) => {
   } catch (err) {
     if (!res.headersSent) send(res, 400, err.message);
   }
-}).listen(3000, process.env.HOST || "127.0.0.1", () => console.log("Open http://localhost:3000"));
+}).listen(process.env.PORT || 3000, process.env.HOST || "127.0.0.1", () => console.log("Open http://localhost:3000"));
