@@ -1,0 +1,46 @@
+body{margin:0;font:16px/1.5 Roboto,"Noto Sans Khmer",sans-serif;background:#111722;color:#e8edf5}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:0 1rem}
+nav{display:flex;flex-wrap:wrap;justify-content:center;background:#1b3351;border-bottom:3px solid #e8b923}
+nav a{color:#fff;padding:.6rem .9rem;text-decoration:none}
+nav a:hover{background:#e8b923;color:#1b3351}
+main{max-width:52rem;margin:auto;padding:1.5rem 1rem}
+input,select,textarea,button{font:inherit;color:inherit;background:#1d2636;padding:.6rem .8rem;border:1px solid #35425a;border-radius:10px;box-sizing:border-box}
+#search,form input,form select,textarea{width:100%}
+textarea{min-height:5rem}
+button{background:#e8b923;border-color:#e8b923;color:#1b3351;font-weight:700;cursor:pointer}
+form{display:grid;gap:.6rem;margin:1rem 0}
+header form{display:flex}
+[hidden]{display:none!important}
+.card{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);background:#f4f5f8;color:#141a26;border-radius:22px;overflow:hidden;margin-bottom:1.2rem;box-shadow:0 10px 30px #0006}
+.media{display:flex;flex-direction:column;justify-content:center;gap:.5rem;padding:1rem;background:#e3e6ee;border-right:4px solid #e8b923;text-align:center}
+.info{padding:1.2rem 1.5rem;overflow-wrap:anywhere}
+.info h2{margin:0 0 .4rem;font-size:1.7rem;line-height:1.25}
+.info p{margin:.3rem 0;white-space:pre-wrap}
+.info button{margin:.6rem .5rem 0 0;padding:.35rem .9rem}
+.tag{display:inline-block;background:#1b3351;color:#fff;border-radius:2rem;padding:0 .7rem;font-size:.8rem}
+.view{width:100%;height:12rem;border:0;border-radius:12px;object-fit:contain;background:#fff}
+.doc{display:grid;place-items:center;height:8rem;border-radius:12px;background:#fff;color:#141a26;font-size:1.4rem;font-weight:700}
+.media a{color:#1b3351;font-size:.9rem;overflow-wrap:anywhere}
+.previews{display:grid;grid-template-columns:repeat(auto-fill,minmax(10rem,1fr));gap:.6rem}
+.subjects{padding:0}
+.subjects li{list-style:none;background:#1d2636;border-radius:14px;margin-bottom:.7rem;border-left:5px solid #e8b923}
+.subjects a{display:flex;justify-content:space-between;padding:1rem;color:inherit;text-decoration:none}
+@media(max-width:36rem){.card{grid-template-columns:1fr}.media{border-right:0;border-bottom:4px solid #e8b923}}
+.school-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 1.5;
+}
+
+.school-logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.school-logo span {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
